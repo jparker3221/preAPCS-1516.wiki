@@ -1,1 +1,1 @@
-Welcome to the preAPCS-1516 wiki!
+Welcome to Jackson's journal!
