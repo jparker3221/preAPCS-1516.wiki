@@ -1,0 +1,2 @@
+Given what we have discussed about the steps of problem solving- what do you predict are the expectations regarding problem solving and writing programs in this class? Why? 
+The expectations for the problem solving are very planned out and elaborate and are to be carried out as so. With using pseudo-code and other pre-planning methods problem solving will be a become a good habit and will get easier.
