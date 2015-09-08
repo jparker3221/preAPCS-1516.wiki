@@ -1,1 +1,1 @@
-me gusta
+Blank Footer
